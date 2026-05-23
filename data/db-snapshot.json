@@ -1,0 +1,997 @@
+{
+  "_meta": {
+    "exported_at": "2026-05-23T14:30:39.235336Z",
+    "source": "framer-clone-backend",
+    "version": 1
+  },
+  "data": {
+    "templates": [
+      {
+        "title": "Echo",
+        "category": "Magazine",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1707836885254-79b6e3d7b18d",
+        "featured": false,
+        "order": 14,
+        "id": "0ad4977e-efb3-4808-ad7f-68b0b20ee0ed",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Verve",
+        "category": "Portfolio",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1707836885254-79b6e3d7b18d",
+        "featured": false,
+        "order": 17,
+        "id": "12f445d8-1863-4733-a8ca-b940704c218a",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Helix",
+        "category": "Startup",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1648134859186-a05fb609f41e",
+        "featured": false,
+        "order": 21,
+        "id": "23b09a22-14e0-4d6a-b1f7-d198d664be13",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Atlas",
+        "category": "SaaS",
+        "tag": "07 SaaS",
+        "image_url": "https://images.unsplash.com/photo-1642132652860-603f4e3c19b7",
+        "featured": true,
+        "order": 7,
+        "id": "27f05bf3-9f3d-463b-943f-7331320fed65",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Algo",
+        "category": "Agency",
+        "tag": "02 Agency",
+        "image_url": "https://images.unsplash.com/photo-1558655146-d09347e92766",
+        "featured": true,
+        "order": 2,
+        "id": "34f6968a-ecd9-4478-bb78-094827e5d0da",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Duna",
+        "category": "Studio",
+        "tag": "01 Studio",
+        "image_url": "https://images.unsplash.com/photo-1648134859177-66e35b61e106",
+        "featured": true,
+        "order": 1,
+        "id": "4b8ac914-a50c-45aa-a847-2a13318ca0f8",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Lumen",
+        "category": "Food",
+        "tag": "08 Food",
+        "image_url": "https://images.unsplash.com/photo-1481487196290-c152efe083f5",
+        "featured": true,
+        "order": 8,
+        "id": "4c1b4734-3268-4336-a03b-ab4d225376a7",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Saga",
+        "category": "Magazine",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1481487196290-c152efe083f5",
+        "featured": false,
+        "order": 19,
+        "id": "4d36ce4b-3874-4482-a448-35f9edb94d7f",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Halo",
+        "category": "AI",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1642132652860-471b4228023e",
+        "featured": false,
+        "order": 18,
+        "id": "4fb273a7-3807-45dd-a487-e85d42f9cf10",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Mira",
+        "category": "Studio",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1637502875124-eb4a9843a2fa",
+        "featured": false,
+        "order": 16,
+        "id": "57bdb657-3a5b-4e81-bce7-efe5398b9e28",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Pixel",
+        "category": "System",
+        "tag": "10 System",
+        "image_url": "https://images.unsplash.com/photo-1602576666092-bf6447a729fc",
+        "featured": true,
+        "order": 10,
+        "id": "59309306-3b8b-4135-ad9a-c89a56bb260b",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Elle",
+        "category": "Magazine",
+        "tag": "03 Magazine",
+        "image_url": "https://images.unsplash.com/photo-1707836885254-79b6e3d7b18d",
+        "featured": true,
+        "order": 3,
+        "id": "59ab53b5-06bb-49c2-8682-05037111702a",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Aurora",
+        "category": "Portfolio",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1648134859177-66e35b61e106",
+        "featured": false,
+        "order": 11,
+        "id": "5cc3ef9c-9a92-48cd-ae45-9e57ebcc4b4b",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Vega",
+        "category": "Agency",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1558655146-d09347e92766",
+        "featured": false,
+        "order": 13,
+        "id": "8164d281-f1e7-488b-8bf2-f17e9c98cc1b",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Glyph",
+        "category": "Design",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1602576666092-bf6447a729fc",
+        "featured": false,
+        "order": 20,
+        "id": "a2c25b80-ffb4-4857-bd30-30181fa583d7",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Boreal",
+        "category": "Agency",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1558655146-d09347e92766",
+        "featured": false,
+        "order": 22,
+        "id": "ae9ad154-6164-4fb6-bbeb-6c5730c237ad",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Coda",
+        "category": "Startup",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1634084462412-b54873c0a56d",
+        "featured": false,
+        "order": 15,
+        "id": "b5403d59-fcef-4214-806f-0fc62fbd8661",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Nimbus",
+        "category": "SaaS",
+        "tag": "",
+        "image_url": "https://images.unsplash.com/photo-1642132652860-471b4228023e",
+        "featured": false,
+        "order": 12,
+        "id": "b713a171-b482-4e76-a9da-c3f1743061e7",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Orbit",
+        "category": "Brand",
+        "tag": "09 Brand",
+        "image_url": "https://images.unsplash.com/photo-1648134859186-a05fb609f41e",
+        "featured": true,
+        "order": 9,
+        "id": "db917c41-a2f8-4b63-b37d-1d73b6edbb5b",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Cartesia",
+        "category": "AI",
+        "tag": "04 AI",
+        "image_url": "https://images.unsplash.com/photo-1642132652860-471b4228023e",
+        "featured": true,
+        "order": 4,
+        "id": "e82dc5f9-900c-474e-9184-5bdd8189aaed",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Nuance",
+        "category": "Design",
+        "tag": "06 Design",
+        "image_url": "https://images.unsplash.com/photo-1634084462412-b54873c0a56d",
+        "featured": true,
+        "order": 6,
+        "id": "ee918dd8-0c45-448d-b275-77d2de1384b5",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      },
+      {
+        "title": "Asco",
+        "category": "Portfolio",
+        "tag": "05 Portfolio",
+        "image_url": "https://images.unsplash.com/photo-1637502875124-eb4a9843a2fa",
+        "featured": true,
+        "order": 5,
+        "id": "f3615505-3991-4432-8721-a859c0567748",
+        "created_at": "2026-05-23T02:40:01.436000Z"
+      }
+    ],
+    "brands": [
+      {
+        "name": "Stripe",
+        "order": 7,
+        "id": "05d6cb65-d447-4cd9-9fe7-7d5d5b0246da"
+      },
+      {
+        "name": "Notion",
+        "order": 6,
+        "id": "06a88dc3-d90c-45ef-898f-3bda3b5c9599"
+      },
+      {
+        "name": "Arc",
+        "order": 9,
+        "id": "1c13da00-08b6-4901-b4b3-31188303f341"
+      },
+      {
+        "name": "Perplexity",
+        "order": 3,
+        "id": "24bffffc-d0b3-4482-8729-a89ab69ea653"
+      },
+      {
+        "name": "Loom",
+        "order": 8,
+        "id": "4dc1f74d-180b-4c09-90bf-0013c2d3e763"
+      },
+      {
+        "name": "Vercel",
+        "order": 5,
+        "id": "73f7adf3-32f3-4d07-8dfe-f7e3d870a007"
+      },
+      {
+        "name": "ElevenLabs",
+        "order": 1,
+        "id": "9936eb42-7bb9-49d7-b1d2-f4ece9cfdc5b"
+      },
+      {
+        "name": "Zapier",
+        "order": 2,
+        "id": "a2182c61-99c6-4b54-976f-8ebe923e6e8b"
+      },
+      {
+        "name": "Dribbble",
+        "order": 0,
+        "id": "aaec4b36-eb8b-4e42-9aa4-f63db910d0f4"
+      },
+      {
+        "name": "Linear",
+        "order": 4,
+        "id": "f51bb464-02c8-46cd-afc8-44b75f9147c4"
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Pixel-perfect designs without writing code. Framer changed how we work.",
+        "author": "Jonas M\u00fcller",
+        "role": "Creative Director, Nuance",
+        "order": 4,
+        "id": "56e30733-2c6a-434c-8903-5279865138f8"
+      },
+      {
+        "quote": "The CMS is a dream. Our marketing team finally owns the website.",
+        "author": "Priya Patel",
+        "role": "CMO, Cartesia",
+        "order": 3,
+        "id": "97d7162b-66d8-434f-b1f3-0a38538bc7f4"
+      },
+      {
+        "quote": "Framer is the missing link between design and development. We ship five times faster.",
+        "author": "Sarah Chen",
+        "role": "Head of Design, Lumen",
+        "order": 1,
+        "id": "9dfd6bfd-6003-4c76-bf0a-49e54aefb693"
+      },
+      {
+        "quote": "We launched our entire site in a weekend. Our investors think it cost ten times what it did.",
+        "author": "Marcus Webb",
+        "role": "Founder, Asco",
+        "order": 2,
+        "id": "b8bc495a-4bb8-4bb1-a3a0-e41984b66614"
+      }
+    ],
+    "stats": [
+      {
+        "value": "100K+",
+        "label": "Sites shipped",
+        "order": 1,
+        "id": "1b93adbd-4f8f-49c5-90ba-508f72c22979"
+      },
+      {
+        "value": "<200ms",
+        "label": "Avg. page load",
+        "order": 3,
+        "id": "3e3079f3-0072-4cfa-bc35-bcd9a1410707"
+      },
+      {
+        "value": "4.9",
+        "label": "G2 rating",
+        "order": 4,
+        "id": "a2ab02b6-6714-4a50-a273-4aa0f3f49675"
+      },
+      {
+        "value": "180",
+        "label": "Countries",
+        "order": 2,
+        "id": "d64dc3c8-fcdd-43b9-a9a4-bffd819ac70a"
+      }
+    ],
+    "newsletter": [
+      {
+        "id": "5a8be446-8ce5-425f-afe6-f0ede5bb0a6a",
+        "email": "qa-test+1@example.com",
+        "created_at": "2026-05-23T04:00:55.450000Z"
+      },
+      {
+        "id": "786dfa31-e186-4665-8a91-7597f652fbbc",
+        "email": "test@example.com",
+        "created_at": "2026-05-23T02:45:06.818000Z"
+      },
+      {
+        "id": "b2f3fc2a-20b7-417a-bb3e-aff46ecf7b61",
+        "email": "mixed@case.com",
+        "created_at": "2026-05-23T02:45:07.165000Z"
+      }
+    ],
+    "ai_outlines": [
+      {
+        "id": "2268f208-8207-4e85-bcdc-da084f95770c",
+        "session_id": "ac0d9598-bd89-40b8-9190-f4b495c3782d",
+        "prompt": "create a site similar to hubspot.com seo",
+        "brand_name": "RankFlow",
+        "hero_headline": "SEO That Scales With Your Growth",
+        "hero_subtitle": "RankFlow gives your team the tools to research, optimize, and dominate search \u2014 all in one intelligent platform.",
+        "primary_cta": "Start For Free",
+        "secondary_cta": "See How It Works",
+        "accent_color": "#FF5C35",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Everything You Need To Rank Higher",
+            "description": "From keyword discovery to on-page grading, RankFlow centralizes your entire SEO workflow so nothing slips through the cracks.",
+            "items": [
+              "Smart keyword research and clustering",
+              "Real-time on-page optimization scores",
+              "Backlink tracking and gap analysis",
+              "Automated technical site audits",
+              "Competitor benchmarking dashboard",
+              "Integrated content brief generator"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Results That Speak For Themselves",
+            "description": "Thousands of marketers and SEO teams trust RankFlow to move the needle on organic traffic and search visibility.",
+            "items": [
+              "3.2x average increase in organic traffic",
+              "Over 18,000 active teams worldwide",
+              "94% of users rank on page one within 90 days",
+              "2 million keywords tracked daily"
+            ]
+          },
+          {
+            "type": "testimonial",
+            "title": "Loved By SEO Teams Everywhere",
+            "description": "Hear from the marketers, founders, and agencies who made RankFlow the center of their search strategy.",
+            "items": [
+              "RankFlow replaced three separate tools overnight \u2014 Mara Chen, Head of Growth at Stackly",
+              "Our organic leads doubled in two quarters \u2014 James Rowan, SEO Lead at Driftbase",
+              "The content brief feature alone is worth every penny \u2014 Priya Nair, Freelance SEO Consultant"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Start Ranking Smarter Today",
+            "description": "Join thousands of teams already winning in search. No credit card required. Full platform access from day one.",
+            "items": [
+              "Free 14-day trial, no commitment",
+              "Onboarding support included",
+              "Cancel anytime"
+            ]
+          }
+        ],
+        "feature_bullets": [
+          "Keyword clusters that convert",
+          "Audit your site in seconds",
+          "Outrank competitors effortlessly",
+          "AI-powered content briefs",
+          "Track rankings across markets",
+          "Actionable insights, zero guesswork"
+        ],
+        "created_at": "2026-05-23T06:20:20.267000Z",
+        "user_id": "5d549961-3fb1-4158-a2d8-614f4ce5819e"
+      },
+      {
+        "id": "4a6bd609-3185-4f5a-a014-92727b3c6499",
+        "session_id": "0eb868b8-e198-49a1-a8a8-3c55ad8060d7",
+        "prompt": "a fintech app for freelancers",
+        "brand_name": "Flowi",
+        "hero_headline": "Your finances, finally built for freelancers",
+        "hero_subtitle": "Flowi handles invoicing, taxes, and cash flow so you can focus on the work that pays you.",
+        "primary_cta": "Start for free",
+        "secondary_cta": "See how it works",
+        "accent_color": "#6366F1",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Everything a freelancer actually needs",
+            "description": "From instant invoices to smart tax estimates, Flowi is the financial co-pilot built around the way you work.",
+            "items": [
+              "Instant invoice generation and tracking",
+              "Automatic tax withholding estimates",
+              "Multi-currency client payments",
+              "Real-time cash flow dashboard",
+              "Expense categorization on autopilot"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Numbers that speak for themselves",
+            "description": "Thousands of freelancers trust Flowi to keep their money moving and their stress low.",
+            "items": [
+              "42 minutes saved per invoice cycle",
+              "Over 18,000 freelancers onboarded",
+              "94% report fewer late payments",
+              "2.3x faster client payment turnaround"
+            ]
+          },
+          {
+            "type": "testimonial",
+            "title": "Loved by independents everywhere",
+            "description": "Designers, developers, consultants \u2014 Flowi fits the workflow of every kind of freelancer.",
+            "items": [
+              "I stopped dreading tax season entirely.",
+              "Getting paid used to take weeks. Now it takes days.",
+              "Finally an app that speaks my language as a freelancer."
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Get paid faster. Stress less.",
+            "description": "Join thousands of freelancers who have made Flowi their financial home base. No credit card required.",
+            "items": [
+              "Free 30-day trial",
+              "No hidden fees",
+              "Cancel anytime"
+            ]
+          }
+        ],
+        "feature_bullets": [
+          "Invoices sent in under 60 seconds",
+          "Smart tax buckets, zero guesswork",
+          "Instant multi-currency payouts",
+          "Cash flow forecasts built for you",
+          "Automated late payment reminders",
+          "Seamless expense tracking always"
+        ],
+        "created_at": "2026-05-23T05:18:02.709000Z"
+      },
+      {
+        "id": "593ed7e8-ea59-434f-bfd2-ffb42cd9ded4",
+        "session_id": "812dc4b0-a96f-4444-9996-27d9e8422c7c",
+        "prompt": "a luxury skincare brand inspired by botanical alchemy",
+        "brand_name": "Florient",
+        "hero_headline": "Ancient Botanicals. Modern Skin Alchemy.",
+        "hero_subtitle": "Florient blends rare plant extracts with precision science to deliver skincare that transforms, repairs, and renews.",
+        "primary_cta": "Shop the Collection",
+        "secondary_cta": "Learn More",
+        "accent_color": "#7C6A3E",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Crafted From Nature, Perfected by Science",
+            "description": "Every formula is rooted in botanical tradition and elevated through modern alchemical precision for visible, lasting results.",
+            "items": [
+              "Cold-pressed rare botanical extracts",
+              "Zero synthetic fragrance, full efficacy",
+              "Clinically tested on all skin types",
+              "Sustainably sourced from heritage farms"
+            ]
+          },
+          {
+            "type": "showcase",
+            "title": "The Ritual Collection",
+            "description": "A curated lineup of serums, oils, and balms \u2014 each one a distillation of centuries-old plant wisdom in modern form.",
+            "items": [
+              "Gold Root Renewal Serum",
+              "Midnight Bloom Face Oil",
+              "Petal Veil Hydration Balm",
+              "Arctic Moss Repair Concentrate"
+            ]
+          },
+          {
+            "type": "testimonial",
+            "title": "Skin That Speaks for Itself",
+            "description": "From first-time users to devoted ritualists, Florient has earned trust through results that feel as luxurious as they look.",
+            "items": [
+              "My skin has never felt this alive \u2014 a true transformation",
+              "The Gold Root Serum is the only product I will ever use",
+              "Luxury without compromise. Florient is in a class of its own"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Begin Your Botanical Ritual Today",
+            "description": "Discover the collection and find your perfect formulation. Complimentary samples with every first order.",
+            "items": null
+          }
+        ],
+        "feature_bullets": [
+          "Rare botanicals sourced from four continents",
+          "Formulated by master cosmetic alchemists",
+          "Refillable packaging, zero compromise luxury",
+          "Visible results within fourteen days",
+          "No parabens, sulfates, or fillers",
+          "Each batch small-batch and hand-inspected"
+        ],
+        "created_at": "2026-05-23T05:10:56.530000Z"
+      },
+      {
+        "id": "7fc1ba9c-35b7-4b94-a549-a30652b5e79c",
+        "session_id": "e8c066ab-7647-4505-9820-cf6c8f840f6b",
+        "prompt": "create a site similar to hubspot.com seo",
+        "brand_name": "Rankly",
+        "hero_headline": "SEO That Actually Moves the Needle",
+        "hero_subtitle": "Rankly unifies keyword research, site audits, and content optimization into one clean, powerful platform built for growth teams.",
+        "primary_cta": "Start for Free",
+        "secondary_cta": "See How It Works",
+        "accent_color": "#F97316",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Everything Your SEO Strategy Needs",
+            "description": "From technical audits to content grading, Rankly gives you the full toolkit to dominate search rankings without switching tabs.",
+            "items": [
+              "Automated site health audits",
+              "Keyword gap and opportunity finder",
+              "AI-powered content scoring",
+              "Backlink tracking and analysis",
+              "Competitor rank monitoring",
+              "Real-time performance dashboards"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Results Teams Actually Brag About",
+            "description": "Thousands of growth teams use Rankly to compound their organic presence and turn search into their most reliable acquisition channel.",
+            "items": [
+              "3.2x average organic traffic increase in 90 days",
+              "40,000 websites audited monthly",
+              "94% of users rank a new keyword in week one",
+              "Average 68% reduction in crawl errors"
+            ]
+          },
+          {
+            "type": "testimonial",
+            "title": "Trusted by Growth-Obsessed Teams",
+            "description": "From lean startups to scaling enterprises, Rankly fits the workflow of teams who treat SEO as a revenue channel, not an afterthought.",
+            "items": [
+              "Rankly replaced three tools overnight and our rankings followed \u2014 Head of Growth, SaaS startup",
+              "The content scorer alone is worth every penny \u2014 SEO Lead, eCommerce brand",
+              "Finally, SEO software that does not feel like it was built in 2009 \u2014 Founder, B2B agency"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Your Competitors Are Already Ranking",
+            "description": "Stop leaving organic traffic on the table. Set up your Rankly workspace in minutes and start climbing search results today.",
+            "items": [
+              "No credit card required",
+              "Full feature access for 14 days",
+              "Onboarding support included"
+            ]
+          }
+        ],
+        "feature_bullets": [
+          "Audit your site in seconds",
+          "Uncover high-intent keyword gaps",
+          "Score and fix content instantly",
+          "Track rivals rank by rank",
+          "Visualize ROI from organic search",
+          "Integrate with tools you love"
+        ],
+        "created_at": "2026-05-23T06:21:31.546000Z",
+        "user_id": "5d549961-3fb1-4158-a2d8-614f4ce5819e"
+      },
+      {
+        "id": "95caece2-74f0-489b-87ee-871a34d9fc80",
+        "session_id": "ecfa9840-be5d-4aa0-b1a8-d90adb932f3a",
+        "prompt": "a coffee subscription service for remote workers",
+        "brand_name": "Deskbrew",
+        "hero_headline": "Fuel Your Focus, Cup by Cup",
+        "hero_subtitle": "Premium single-origin coffee delivered to your door. Crafted for remote workers who refuse to settle for bad coffee.",
+        "primary_cta": "Start Brewing",
+        "secondary_cta": "Explore Blends",
+        "accent_color": "#C2601F",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Built for the Way You Work",
+            "description": "Every detail of Deskbrew is designed around the remote work lifestyle, from flexible delivery to roast profiles matched to your schedule.",
+            "items": [
+              "Choose your roast intensity and grind size",
+              "Pause or skip deliveries anytime",
+              "Curated blends for focus, energy, and wind-down",
+              "Free shipping on every subscription"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Numbers That Speak for Themselves",
+            "description": "Thousands of remote workers have already upgraded their home office setup with Deskbrew.",
+            "items": [
+              "12,000+ active subscribers",
+              "98% on-time delivery rate",
+              "40+ unique single-origin roasts",
+              "4.9 average customer rating"
+            ]
+          },
+          {
+            "type": "testimonial",
+            "title": "Loved by Remote Teams Everywhere",
+            "description": "From solo freelancers to distributed teams, Deskbrew has become the essential morning ritual for focused professionals.",
+            "items": [
+              "My productivity went up the moment I switched \u2014 Sara M., Designer",
+              "The best coffee I have ever had delivered to my home \u2014 James T., Engineer",
+              "Flexible, delicious, and incredibly consistent \u2014 Priya K., Product Manager"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Your Best Work Starts Here",
+            "description": "Join thousands of remote workers who never compromise on their coffee. First bag ships free, cancel anytime.",
+            "items": [
+              "No commitment required",
+              "First bag on us",
+              "Delivered fresh, roasted to order"
+            ]
+          }
+        ],
+        "feature_bullets": [
+          "Freshly roasted before every shipment",
+          "Flexible plans for any schedule",
+          "Sourced from top-tier farms globally",
+          "Grind options for every brew method",
+          "Pause, skip, or cancel anytime",
+          "Exclusive blends for deep focus"
+        ],
+        "created_at": "2026-05-23T05:18:14.934000Z"
+      },
+      {
+        "id": "a2fabb01-1ac7-4b3a-a455-59b2a67be428",
+        "session_id": "ee42e742-0eff-4d32-8550-c8aae86e5af4",
+        "prompt": "a luxury skincare brand inspired by botanical alchemy",
+        "brand_name": "Aurveda",
+        "hero_headline": "Skincare Distilled From Nature's Rarest Botanicals",
+        "hero_subtitle": "Precision formulas rooted in botanical alchemy. Luxurious, potent, and crafted for skin that demands more.",
+        "primary_cta": "Explore the Collection",
+        "secondary_cta": "Learn Our Process",
+        "accent_color": "#7C6A2D",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Where Ancient Botany Meets Modern Science",
+            "description": "Every formula is a deliberate act of alchemy \u2014 rare plant extracts transformed through cold-process distillation into high-performance skincare.",
+            "items": [
+              "Cold-process botanical extraction",
+              "Zero synthetic fillers or fragrance",
+              "Clinically validated active concentrations",
+              "Sustainably wildcrafted ingredients"
+            ]
+          },
+          {
+            "type": "showcase",
+            "title": "The Ritual Collection",
+            "description": "Six products. Decades of botanical research. Each piece in the collection targets a distinct layer of skin health with obsessive precision.",
+            "items": [
+              "Elixir Serum \u2014 adaptogenic radiance",
+              "Root Balm \u2014 deep barrier restoration",
+              "Petal Mist \u2014 living hydration mist",
+              "Aureate Oil \u2014 gold-infused resurfacing"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Results Backed by Real Numbers",
+            "description": "Independent clinical studies and thousands of loyal customers confirm what botanical alchemy has always promised \u2014 transformation you can measure.",
+            "items": [
+              "94% reported visibly smoother skin in 14 days",
+              "3x higher absorption than industry-standard serums",
+              "Over 40 rare botanicals sourced across 12 countries",
+              "Formulated across 8 years of lab research"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Begin Your Ritual Today",
+            "description": "Discover the collection that blurs the line between luxury and science. Your skin's most transformative chapter starts here.",
+            "items": null
+          }
+        ],
+        "feature_bullets": [
+          "Rare botanicals, zero compromise",
+          "Alchemy refined over eight years",
+          "Skin-identical molecular absorption",
+          "Ethically sourced, rigorously tested",
+          "Fragrance-free luxury formulations",
+          "Visible results within two weeks"
+        ],
+        "created_at": "2026-05-23T05:17:36.771000Z"
+      },
+      {
+        "id": "aacbe631-f216-4cee-a65c-df97a20367dc",
+        "session_id": "f23db3c5-f10d-4626-8af5-148234616a26",
+        "prompt": "a luxury skincare brand inspired by botanical alchemy",
+        "brand_name": "Auravelle",
+        "hero_headline": "Ancient Botanicals. Radically Modern Skin.",
+        "hero_subtitle": "Auravelle fuses rare plant extracts with precision skincare science to deliver results that feel like ritual.",
+        "primary_cta": "Shop the Collection",
+        "secondary_cta": "Learn Our Process",
+        "accent_color": "#7C5C3E",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Formulated at the Edge of Nature",
+            "description": "Every product begins in the wild and ends in the lab \u2014 where botanical potency meets dermatological precision.",
+            "items": [
+              "Cold-pressed rare plant oils sourced from three continents",
+              "Zero synthetic fillers, full clinical efficacy",
+              "pH-balanced for all skin types and tones",
+              "Small-batch crafted for maximum freshness"
+            ]
+          },
+          {
+            "type": "showcase",
+            "title": "The Alchemy Collection",
+            "description": "Six transformative formulas. Each one a single obsession \u2014 targeting texture, luminosity, resilience, and deep hydration.",
+            "items": [
+              "Lunar Serum \u2014 retexturizing night concentrate",
+              "Verdant Veil \u2014 barrier-restoring moisturizer",
+              "Gold Root Oil \u2014 brightening facial elixir",
+              "Petal Reset \u2014 gentle enzyme exfoliant"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Results Rooted in Real Science",
+            "description": "Independent clinical trials and thousands of loyal skin rituals back every claim we make.",
+            "items": [
+              "94% reported visibly smoother skin in 14 days",
+              "Over 60 botanicals sourced across 18 countries",
+              "12 formulation years before our first public launch",
+              "Certified clean by three independent labs"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Your Ritual Starts Here",
+            "description": "Discover the collection built for skin that deserves more than ordinary. Free shipping on your first order.",
+            "items": null
+          }
+        ],
+        "feature_bullets": [
+          "Rare botanicals. Clinically proven results.",
+          "Luxury that respects your skin barrier",
+          "Fragrance-free, potency-forward formulas",
+          "Sustainably sourced, never compromised",
+          "Dermatologist-tested on all skin tones",
+          "Refillable packaging. Zero guilt."
+        ],
+        "created_at": "2026-05-23T05:18:48.131000Z"
+      },
+      {
+        "id": "b8ca1e25-0c8e-4d1e-8760-c4b6608919d9",
+        "session_id": "0eb868b8-e198-49a1-a8a8-3c55ad8060d7",
+        "prompt": "a coffee subscription service",
+        "brand_name": "Groundwork",
+        "hero_headline": "Your Perfect Cup, Every Morning",
+        "hero_subtitle": "Freshly roasted single-origin coffee delivered to your door. Curated by experts, tailored to your taste.",
+        "primary_cta": "Start Brewing",
+        "secondary_cta": "Explore Roasts",
+        "accent_color": "#C2601F",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Coffee That Works As Hard As You",
+            "description": "Every bag is roasted to order, shipped within 24 hours, and matched to your brewing style and flavor preferences.",
+            "items": [
+              "Roasted fresh on demand",
+              "Personalized flavor profiling",
+              "Flexible delivery schedules",
+              "Skip or cancel anytime"
+            ]
+          },
+          {
+            "type": "showcase",
+            "title": "Sourced From the World's Best Farms",
+            "description": "We partner directly with small-batch farms across Ethiopia, Colombia, and Guatemala to bring you exceptional, traceable beans.",
+            "items": [
+              "Ethiopia Yirgacheffe",
+              "Colombia Huila",
+              "Guatemala Antigua",
+              "Seasonal Limited Releases"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Trusted By Serious Coffee Drinkers",
+            "description": "Numbers that reflect our obsession with quality and the community we have built one great cup at a time.",
+            "items": [
+              "40,000+ subscribers",
+              "98% retention rate",
+              "12 origin farms",
+              "Roasted within 24 hours"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Ready to Upgrade Your Morning?",
+            "description": "Join thousands of coffee lovers who never settle for average. Your first bag ships free, no commitment required.",
+            "items": [
+              "First bag free",
+              "No lock-in contracts",
+              "Cancel anytime"
+            ]
+          }
+        ],
+        "feature_bullets": [
+          "Roasted fresh, shipped fast",
+          "Tailored to your taste profile",
+          "Direct-trade ethical sourcing",
+          "Pause or skip anytime",
+          "Whole bean or ground options",
+          "Expert brew guides included"
+        ],
+        "created_at": "2026-05-23T05:17:48.211000Z"
+      },
+      {
+        "id": "e3f0139d-874f-4498-82cc-8922528b67ae",
+        "session_id": "01474896-f5d4-4744-bddb-a2965a1f9737",
+        "prompt": "a fintech platform for freelance designers",
+        "brand_name": "Solvy",
+        "hero_headline": "Your Finances, Designed for Creatives",
+        "hero_subtitle": "Solvy gives freelance designers one smart hub to invoice clients, track income, and get paid faster.",
+        "primary_cta": "Start for Free",
+        "secondary_cta": "See How It Works",
+        "accent_color": "#7C3AED",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Everything a Designer's Business Needs",
+            "description": "From proposals to payouts, Solvy handles the financial side so you can stay in your creative zone.",
+            "items": [
+              "Instant branded invoicing",
+              "Multi-currency client payments",
+              "Real-time income tracking",
+              "Automated tax estimates",
+              "Project-based expense logging"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Built for the Numbers That Matter",
+            "description": "Thousands of independent designers trust Solvy to keep their business healthy and their cash flowing.",
+            "items": [
+              "12,000+ active freelancers",
+              "98% invoice open rate",
+              "2x faster payment cycles",
+              "40% less time on admin"
+            ]
+          },
+          {
+            "type": "testimonial",
+            "title": "Loved by Designers Who Hate Spreadsheets",
+            "description": "Real feedback from real creatives who switched to Solvy and never looked back.",
+            "items": [
+              "Solvy cut my invoicing time to minutes. Game changer. \u2014 Mara L., Brand Designer",
+              "I finally understand my finances without hiring an accountant. \u2014 Jonas R., UI Freelancer",
+              "Getting paid used to stress me out. Now it just happens. \u2014 Priya S., Product Designer"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Stop Chasing Payments. Start Growing.",
+            "description": "Join thousands of freelance designers who run a cleaner, smarter, more profitable creative business with Solvy.",
+            "items": null
+          }
+        ],
+        "feature_bullets": [
+          "Invoices that look as good as your work",
+          "Get paid in any currency, instantly",
+          "Know your taxes before they surprise you",
+          "Track every project, every dollar",
+          "Proposals that convert clients faster",
+          "One dashboard for your entire business"
+        ],
+        "created_at": "2026-05-23T05:18:26.660000Z"
+      },
+      {
+        "id": "ec96b36e-627c-4aa5-90a5-a4febc8a0329",
+        "session_id": "4b0f4eb3-724d-4e03-bfaf-1fba11854ddd",
+        "prompt": "A minimalist running shoe brand for urban athletes",
+        "brand_name": "Strideform",
+        "hero_headline": "Built for the City. Made to Move.",
+        "hero_subtitle": "Minimalist running shoes engineered for urban athletes who demand performance without the bulk.",
+        "primary_cta": "Shop Now",
+        "secondary_cta": "Explore Models",
+        "accent_color": "#E83A2F",
+        "sections": [
+          {
+            "type": "features",
+            "title": "Designed for Every Block You Run",
+            "description": "Every detail is stripped back and optimized. No excess, no compromise \u2014 just the essentials that make you faster in the city.",
+            "items": [
+              "Ultra-lightweight foam midsole",
+              "Grippy urban outsole rubber",
+              "Seamless breathable upper",
+              "Low-profile minimalist silhouette"
+            ]
+          },
+          {
+            "type": "showcase",
+            "title": "The Shoe the City Demands",
+            "description": "From pre-dawn sprints to cross-town commutes, Strideform moves with you through every surface, season, and stride.",
+            "items": [
+              "Pavement-ready traction",
+              "All-weather durability",
+              "Sleek monochrome colorways"
+            ]
+          },
+          {
+            "type": "stats",
+            "title": "Numbers That Speak for Themselves",
+            "description": "Strideform is trusted by thousands of urban runners who refuse to sacrifice form for function.",
+            "items": [
+              "38g average weight reduction",
+              "12,000 urban athletes and counting",
+              "4.9 average review rating",
+              "3 years of R&D"
+            ]
+          },
+          {
+            "type": "cta",
+            "title": "Your Next Run Starts Here",
+            "description": "Step into a shoe built for the streets you know. Limited colorways available \u2014 order yours before they sell out.",
+            "items": null
+          }
+        ],
+        "feature_bullets": [
+          "Weighs less than your excuses",
+          "Grip that owns the pavement",
+          "Breathable from mile one",
+          "Minimalist form, maximum output",
+          "Built for speed and style",
+          "Engineered for urban terrain"
+        ],
+        "created_at": "2026-05-23T05:14:18.150000Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "5d549961-3fb1-4158-a2d8-614f4ce5819e",
+        "name": "Mike",
+        "email": "williams342@msn.com",
+        "created_at": "2026-05-23T06:16:52.607000Z"
+      }
+    ]
+  }
+}
